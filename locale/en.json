@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Vietnamese interface",
+    "description": "Adds Tiếng Việt to the language selector and translates DeepSeek Harness interface strings. After installing, open Settings → General → Language and choose Tiếng Việt. Covers 88 interface string groups plus official plugin titles and descriptions; dynamic content and a few Electron/library-rendered parts may remain in English."
+  }
+}

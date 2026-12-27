@@ -1,0 +1,63 @@
+{
+  "name": "@local/dsh-vietnamese-ui",
+  "version": "1.0.0",
+  "description": "Bản địa hóa đầy đủ giao diện DeepSeek Harness sang tiếng Việt.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "vietnamese",
+    "localization",
+    "i18n"
+  ],
+  "author": "Nguyễn Phú Quyết (https://github.com/nguyenphuquyet)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nguyenphuquyet/dsh-vietnamese-ui.git"
+  },
+  "homepage": "https://github.com/nguyenphuquyet/dsh-vietnamese-ui#readme",
+  "bugs": {
+    "url": "https://github.com/nguyenphuquyet/dsh-vietnamese-ui/issues"
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "scripts": {
+    "build": "node scripts/build-client.cjs",
+    "test": "node scripts/validate.cjs",
+    "check": "node scripts/validate.cjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "i18n",
+    "scripts"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

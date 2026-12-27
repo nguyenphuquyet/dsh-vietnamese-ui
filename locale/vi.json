@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Giao diện tiếng Việt",
+    "description": "Thêm Tiếng Việt vào danh sách ngôn ngữ và dịch chuỗi giao diện DeepSeek Harness. Sau khi cài đặt, mở Cài đặt → Chung → Ngôn ngữ rồi chọn Tiếng Việt. Bao gồm 88 nhóm chuỗi giao diện cùng tiêu đề, mô tả của các plugin chính thức; nội dung động và một vài thành phần do Electron/thư viện vẽ có thể vẫn bằng tiếng Anh."
+  }
+}
